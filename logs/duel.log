@@ -1,0 +1,16 @@
+layers 0
+135570 passages, 9004909 tokens, vocabulary 8192, 1.13M parameters, 2 threads
+step   500  loss 4.991  acc 0.058  kl  15.5  |  held-out loss 4.434  acc 0.146  |  grad 0.66  73 ms/step
+step  1000  loss 4.344  acc 0.142  kl  20.3  |  held-out loss 4.199  acc 0.178  |  grad 0.62  73 ms/step
+step  1500  loss 4.121  acc 0.177  kl  18.0  |  held-out loss 4.004  acc 0.188  |  grad 0.58  76 ms/step
+step  2000  loss 3.961  acc 0.199  kl  16.7  |  held-out loss 3.876  acc 0.215  |  grad 0.64  72 ms/step
+step  2500  loss 3.862  acc 0.214  kl  16.0  |  held-out loss 3.793  acc 0.213  |  grad 0.70  72 ms/step
+step  3000  loss 3.810  acc 0.221  kl  15.8  |  held-out loss 3.763  acc 0.223  |  grad 0.67  72 ms/step
+layers 2
+135570 passages, 9004909 tokens, vocabulary 8192, 1.52M parameters, 2 threads
+step   500  loss 4.997  acc 0.045  kl   9.1  |  held-out loss 4.462  acc 0.129  |  grad 3.62  274 ms/step
+step  1000  loss 4.417  acc 0.116  kl  13.0  |  held-out loss 4.235  acc 0.135  |  grad 3.24  264 ms/step
+step  1500  loss 4.180  acc 0.153  kl  12.7  |  held-out loss 4.072  acc 0.188  |  grad 3.24  258 ms/step
+step  2000  loss 4.003  acc 0.180  kl  12.2  |  held-out loss 3.915  acc 0.191  |  grad 3.41  258 ms/step
+step  2500  loss 3.898  acc 0.196  kl  11.8  |  held-out loss 3.863  acc 0.205  |  grad 3.99  266 ms/step
+step  3000  loss 3.845  acc 0.204  kl  11.5  |  held-out loss 3.837  acc 0.207  |  grad 4.09  265 ms/step

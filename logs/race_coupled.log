@@ -1,0 +1,111 @@
+#### coupled ellipsoid seed 1
+step  3000  loss 0.024  acc 0.994  kl  29.8  |  held-out loss 0.157  acc 0.949  |  grad 0.15  44 ms/step
+1000 queries against 3500 unseen passages, 4 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      241            99.4%          98.8%        0.714           63.8
+         3      263            99.0%          97.0%        1.128           56.6
+         4      251            96.0%          85.3%        1.472           54.3
+         5      245            91.6%          62.4%        1.643           54.4
+       all     1000            95.6%          86.0%        1.241           57.2
+  passage entropy 64.4; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### coupled diagonal seed 1
+step  3000  loss 0.035  acc 0.991  kl  24.7  |  held-out loss 0.223  acc 0.934  |  grad 0.19  21 ms/step
+1000 queries against 3500 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      241            98.8%          97.5%        0.817           69.6
+         3      263            98.1%          94.3%        1.378           64.5
+         4      251            94.3%          78.9%        1.632           63.9
+         5      245            88.5%          53.1%        1.754           65.8
+       all     1000            93.7%          81.1%        1.399           65.9
+  passage entropy 72.2; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### coupled point seed 1
+step  3000  loss 0.042  acc 0.988  kl  28.0  |  held-out loss 0.199  acc 0.945  |  grad 0.18  21 ms/step
+1000 queries against 3500 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      241            98.5%          97.1%        1.039           52.3
+         3      263            96.8%          90.5%        1.556           52.3
+         4      251            91.4%          70.1%        1.895           52.3
+         5      245            82.0%          36.7%        2.181           52.3
+       all     1000            90.3%          73.8%        1.670           52.3
+  passage entropy 52.3; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### coupled ellipsoid seed 2
+step  3000  loss 0.025  acc 0.994  kl  30.0  |  held-out loss 0.121  acc 0.965  |  grad 0.26  44 ms/step
+1000 queries against 3500 unseen passages, 4 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      241            99.8%          99.6%        0.688           63.5
+         3      263            98.9%          96.6%        1.195           56.8
+         4      251            95.9%          84.5%        1.524           54.5
+         5      245            90.0%          56.7%        1.713           54.9
+       all     1000            95.1%          84.5%        1.282           57.3
+  passage entropy 64.1; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### coupled diagonal seed 2
+step  3000  loss 0.038  acc 0.990  kl  25.2  |  held-out loss 0.208  acc 0.932  |  grad 0.38  21 ms/step
+1000 queries against 3500 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      241            99.2%          98.3%        0.909           69.5
+         3      263            97.8%          93.5%        1.381           64.6
+         4      251            92.8%          74.5%        1.681           64.7
+         5      245            87.5%          50.2%        1.783           66.2
+       all     1000            93.0%          79.3%        1.441           66.2
+  passage entropy 71.3; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### coupled point seed 2
+step  3000  loss 0.044  acc 0.988  kl  28.0  |  held-out loss 0.175  acc 0.945  |  grad 0.43  21 ms/step
+1000 queries against 3500 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      241            99.8%          99.6%        0.951           52.3
+         3      263            97.6%          92.8%        1.368           52.3
+         4      251            90.5%          67.3%        1.810           52.3
+         5      245            82.1%          36.3%        2.188           52.3
+       all     1000            90.5%          74.2%        1.579           52.3
+  passage entropy 52.3; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### coupled ellipsoid seed 3
+step  3000  loss 0.026  acc 0.993  kl  29.8  |  held-out loss 0.096  acc 0.967  |  grad 0.25  48 ms/step
+1000 queries against 3500 unseen passages, 4 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      241           100.0%         100.0%        0.678           63.2
+         3      263            98.1%          94.3%        1.279           56.3
+         4      251            95.4%          83.3%        1.648           54.6
+         5      245            90.8%          60.4%        1.736           55.5
+       all     1000            95.0%          84.6%        1.339           57.3
+  passage entropy 64.1; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### coupled diagonal seed 3
+step  3000  loss 0.040  acc 0.989  kl  25.1  |  held-out loss 0.162  acc 0.945  |  grad 0.38  22 ms/step
+1000 queries against 3500 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      241            99.6%          99.2%        0.852           69.5
+         3      263            96.5%          89.4%        1.523           64.5
+         4      251            91.4%          68.9%        1.691           64.9
+         5      245            85.9%          44.9%        1.993           66.2
+       all     1000            91.7%          75.7%        1.518           66.2
+  passage entropy 71.9; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### coupled point seed 3
+step  3000  loss 0.045  acc 0.987  kl  28.0  |  held-out loss 0.196  acc 0.941  |  grad 0.31  21 ms/step
+1000 queries against 3500 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      241            99.6%          99.2%        0.942           52.3
+         3      263            96.7%          90.5%        1.444           52.3
+         4      251            90.4%          65.7%        1.887           52.3
+         5      245            84.2%          41.6%        2.210           52.3
+       all     1000            90.9%          74.4%        1.622           52.3
+  passage entropy 52.3; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### wiki ellipsoid seed 1
+step  3000  loss 0.526  acc 0.849  kl  37.5  |  held-out loss 6.854  acc 0.195  |  grad 1.88  71 ms/step
+1000 queries against 2620 unseen passages, 4 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      656            30.0%          10.1%        8.548           59.4
+         3      169            19.5%           1.8%        8.376           63.9
+         4       74            18.6%           4.1%        7.181           66.0
+         5      101            18.2%           1.0%        6.684           68.5
+       all     1000            24.4%           7.3%        8.229           61.6
+  passage entropy 69.6; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### wiki diagonal seed 1
+step  3000  loss 0.541  acc 0.844  kl  23.8  |  held-out loss 6.214  acc 0.188  |  grad 1.74  45 ms/step
+1000 queries against 2620 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      656            28.8%           8.8%        8.145           72.0
+         3      169            15.8%           0.6%        7.831           75.9
+         4       74            20.3%           4.1%        6.804           77.6
+         5      101            18.2%           0.0%        6.716           79.6
+       all     1000            23.3%           6.2%        7.849           73.8
+  passage entropy 78.8; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### wiki point seed 1

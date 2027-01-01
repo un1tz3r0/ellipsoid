@@ -1,0 +1,83 @@
+#### wiki80k layers 0 steps 48000
+80104 ambiguous items, vocabulary 8192, 1.67M parameters, 0 axes, 2 threads
+step  1000  loss 4.704  acc 0.071  kl   5.7  |  held-out loss 4.828  acc 0.031  |  grad 0.84  38 ms/step
+step  2000  loss 4.158  acc 0.132  kl   8.1  |  held-out loss 4.635  acc 0.080  |  grad 0.67  38 ms/step
+step  3000  loss 3.984  acc 0.157  kl   9.1  |  held-out loss 4.550  acc 0.074  |  grad 0.64  40 ms/step
+step  4000  loss 3.888  acc 0.171  kl   9.6  |  held-out loss 4.462  acc 0.102  |  grad 0.65  40 ms/step
+step  5000  loss 3.827  acc 0.180  kl  10.1  |  held-out loss 4.372  acc 0.098  |  grad 0.63  38 ms/step
+step  6000  loss 3.775  acc 0.188  kl  10.4  |  held-out loss 4.483  acc 0.100  |  grad 0.68  40 ms/step
+step  7000  loss 3.739  acc 0.194  kl  10.7  |  held-out loss 4.418  acc 0.096  |  grad 0.67  42 ms/step
+step  8000  loss 3.703  acc 0.200  kl  10.9  |  held-out loss 4.409  acc 0.098  |  grad 0.70  40 ms/step
+step  9000  loss 3.676  acc 0.203  kl  11.0  |  held-out loss 4.435  acc 0.109  |  grad 0.72  41 ms/step
+step 10000  loss 3.658  acc 0.206  kl  11.2  |  held-out loss 4.333  acc 0.104  |  grad 0.72  39 ms/step
+step 11000  loss 3.630  acc 0.210  kl  11.3  |  held-out loss 4.310  acc 0.117  |  grad 0.71  38 ms/step
+step 12000  loss 3.618  acc 0.212  kl  11.4  |  held-out loss 4.364  acc 0.086  |  grad 0.79  38 ms/step
+step 13000  loss 3.615  acc 0.213  kl  11.5  |  held-out loss 4.311  acc 0.098  |  grad 0.72  37 ms/step
+step 14000  loss 3.585  acc 0.217  kl  11.6  |  held-out loss 4.271  acc 0.119  |  grad 0.72  38 ms/step
+step 15000  loss 3.575  acc 0.219  kl  11.7  |  held-out loss 4.403  acc 0.092  |  grad 0.78  38 ms/step
+step 16000  loss 3.551  acc 0.223  kl  11.8  |  held-out loss 4.351  acc 0.102  |  grad 0.81  38 ms/step
+step 17000  loss 3.536  acc 0.226  kl  11.9  |  held-out loss 4.291  acc 0.100  |  grad 0.94  39 ms/step
+step 18000  loss 3.527  acc 0.226  kl  12.0  |  held-out loss 4.232  acc 0.123  |  grad 0.83  40 ms/step
+step 19000  loss 3.502  acc 0.230  kl  12.0  |  held-out loss 4.242  acc 0.115  |  grad 0.78  41 ms/step
+step 20000  loss 3.492  acc 0.230  kl  12.0  |  held-out loss 4.257  acc 0.131  |  grad 0.92  39 ms/step
+step 21000  loss 3.479  acc 0.233  kl  12.1  |  held-out loss 4.165  acc 0.129  |  grad 0.92  38 ms/step
+step 22000  loss 3.458  acc 0.237  kl  12.2  |  held-out loss 4.161  acc 0.133  |  grad 0.93  39 ms/step
+step 23000  loss 3.433  acc 0.239  kl  12.3  |  held-out loss 4.154  acc 0.127  |  grad 1.08  40 ms/step
+step 24000  loss 3.417  acc 0.242  kl  12.3  |  held-out loss 4.124  acc 0.123  |  grad 0.99  40 ms/step
+step 25000  loss 3.402  acc 0.244  kl  12.4  |  held-out loss 4.090  acc 0.145  |  grad 1.09  40 ms/step
+step 26000  loss 3.376  acc 0.248  kl  12.5  |  held-out loss 4.035  acc 0.137  |  grad 1.07  39 ms/step
+step 27000  loss 3.352  acc 0.251  kl  12.5  |  held-out loss 4.116  acc 0.125  |  grad 1.10  41 ms/step
+step 28000  loss 3.328  acc 0.255  kl  12.6  |  held-out loss 4.084  acc 0.131  |  grad 1.21  40 ms/step
+step 29000  loss 3.314  acc 0.258  kl  12.6  |  held-out loss 3.999  acc 0.154  |  grad 1.20  39 ms/step
+step 30000  loss 3.289  acc 0.260  kl  12.7  |  held-out loss 4.137  acc 0.141  |  grad 1.28  40 ms/step
+step 31000  loss 3.262  acc 0.265  kl  12.8  |  held-out loss 4.054  acc 0.143  |  grad 1.39  39 ms/step
+step 32000  loss 3.243  acc 0.267  kl  12.8  |  held-out loss 3.954  acc 0.170  |  grad 1.31  36 ms/step
+step 33000  loss 3.221  acc 0.269  kl  12.9  |  held-out loss 3.934  acc 0.178  |  grad 1.38  36 ms/step
+step 34000  loss 3.187  acc 0.275  kl  13.0  |  held-out loss 3.875  acc 0.188  |  grad 1.60  36 ms/step
+step 35000  loss 3.172  acc 0.277  kl  13.0  |  held-out loss 3.887  acc 0.172  |  grad 1.47  38 ms/step
+step 36000  loss 3.147  acc 0.281  kl  13.1  |  held-out loss 3.894  acc 0.168  |  grad 1.56  37 ms/step
+step 37000  loss 3.125  acc 0.285  kl  13.2  |  held-out loss 3.817  acc 0.189  |  grad 1.66  37 ms/step
+step 38000  loss 3.098  acc 0.288  kl  13.2  |  held-out loss 3.847  acc 0.188  |  grad 1.60  37 ms/step
+step 39000  loss 3.073  acc 0.292  kl  13.4  |  held-out loss 3.779  acc 0.191  |  grad 1.74  38 ms/step
+step 40000  loss 3.053  acc 0.295  kl  13.4  |  held-out loss 3.767  acc 0.201  |  grad 1.81  38 ms/step
+step 41000  loss 3.040  acc 0.296  kl  13.4  |  held-out loss 3.772  acc 0.199  |  grad 1.72  38 ms/step
+step 42000  loss 3.026  acc 0.298  kl  13.5  |  held-out loss 3.761  acc 0.188  |  grad 1.77  36 ms/step
+step 43000  loss 3.008  acc 0.301  kl  13.5  |  held-out loss 3.757  acc 0.191  |  grad 1.85  36 ms/step
+step 44000  loss 2.999  acc 0.303  kl  13.6  |  held-out loss 3.754  acc 0.193  |  grad 1.83  37 ms/step
+step 45000  loss 2.985  acc 0.305  kl  13.6  |  held-out loss 3.748  acc 0.197  |  grad 1.90  37 ms/step
+step 46000  loss 2.974  acc 0.306  kl  13.6  |  held-out loss 3.727  acc 0.193  |  grad 1.92  36 ms/step
+step 47000  loss 2.958  acc 0.308  kl  13.7  |  held-out loss 3.724  acc 0.199  |  grad 1.98  36 ms/step
+step 48000  loss 2.955  acc 0.309  kl  13.7  |  held-out loss 3.697  acc 0.197  |  grad 1.92  38 ms/step
+== on the 20k test items
+1000 queries against 2616 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      663            27.5%          13.1%        4.804           82.3
+         3      163            18.4%           1.2%        4.884           83.3
+         4       69            15.2%           4.3%        5.057           83.0
+         5      105            13.0%           0.0%        4.928           82.4
+       all     1000            21.6%           9.2%        4.847           82.5
+  passage entropy 84.2; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### wiki20k layers 1 steps 12000
+20000 ambiguous items, vocabulary 8192, 2.12M parameters, 0 axes, 2 threads
+step  1000  loss 4.613  acc 0.072  kl   4.8  |  held-out loss 4.584  acc 0.066  |  grad 3.58  463 ms/step
+step  2000  loss 3.881  acc 0.152  kl   7.4  |  held-out loss 4.106  acc 0.125  |  grad 3.27  391 ms/step
+step  3000  loss 3.580  acc 0.196  kl   8.6  |  held-out loss 4.022  acc 0.139  |  grad 3.90  375 ms/step
+step  4000  loss 3.380  acc 0.227  kl   9.2  |  held-out loss 3.809  acc 0.203  |  grad 4.02  375 ms/step
+step  5000  loss 3.191  acc 0.256  kl   9.7  |  held-out loss 3.577  acc 0.221  |  grad 3.94  371 ms/step
+step  6000  loss 3.035  acc 0.284  kl  10.1  |  held-out loss 3.479  acc 0.240  |  grad 4.71  365 ms/step
+step  7000  loss 2.891  acc 0.308  kl  10.4  |  held-out loss 3.407  acc 0.254  |  grad 5.06  350 ms/step
+step  8000  loss 2.753  acc 0.331  kl  10.7  |  held-out loss 3.218  acc 0.250  |  grad 5.10  354 ms/step
+step  9000  loss 2.619  acc 0.356  kl  11.1  |  held-out loss 3.177  acc 0.260  |  grad 5.69  353 ms/step
+step 10000  loss 2.515  acc 0.375  kl  11.3  |  held-out loss 3.011  acc 0.283  |  grad 6.03  347 ms/step
+step 11000  loss 2.441  acc 0.388  kl  11.5  |  held-out loss 2.955  acc 0.287  |  grad 6.55  358 ms/step
+step 12000  loss 2.396  acc 0.397  kl  11.6  |  held-out loss 2.925  acc 0.289  |  grad 6.49  361 ms/step
+== on the 20k test items
+1000 queries against 2616 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      663            36.3%          17.0%        4.302           81.9
+         3      163            24.3%           3.1%        4.686           83.2
+         4       69            15.6%           2.9%        4.771           83.6
+         5      105            18.1%           1.9%        4.555           83.8
+       all     1000            28.2%          12.2%        4.424           82.4
+  passage entropy 83.7; excess is the divergence from an even split over the true senses, so 0 is perfect
+ALLDONE

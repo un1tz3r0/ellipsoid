@@ -1,0 +1,49 @@
+== abl 0 seed 1
+step  3000  loss 3.785  acc 0.227  kl  16.6  |  held-out loss 3.788  acc 0.203  |  grad 0.77  81 ms/step
+news
+  overlap of distributions      R@1   7.5%   R@10  25.8%
+  expected calibration error 2.0%
+wiki
+  overlap of distributions      R@1   2.2%   R@10   9.0%
+  expected calibration error 1.4%
+== abl 1 seed 1
+step  3000  loss 3.787  acc 0.224  kl   7.6  |  held-out loss 3.770  acc 0.229  |  grad 0.84  79 ms/step
+news
+  overlap of distributions      R@1   8.3%   R@10  26.7%
+  expected calibration error 2.2%
+wiki
+  overlap of distributions      R@1   2.0%   R@10   9.2%
+  expected calibration error 0.9%
+== abl 2 seed 1
+step  3000  loss 3.976  acc 0.199  kl  18.3  |  held-out loss 3.933  acc 0.203  |  grad 0.80  80 ms/step
+news
+  overlap of distributions      R@1   6.4%   R@10  23.4%
+  expected calibration error 3.2%
+wiki
+  overlap of distributions      R@1   1.6%   R@10   8.4%
+  expected calibration error 0.2%
+== abl 0 seed 2
+step  3000  loss 3.769  acc 0.230  kl  17.0  |  held-out loss 3.798  acc 0.217  |  grad 0.81  79 ms/step
+news
+  overlap of distributions      R@1   8.1%   R@10  26.8%
+  expected calibration error 2.1%
+wiki
+  overlap of distributions      R@1   2.4%   R@10  10.1%
+  expected calibration error 1.1%
+== abl 1 seed 2
+step  3000  loss 3.766  acc 0.227  kl   7.6  |  held-out loss 3.802  acc 0.217  |  grad 0.86  79 ms/step
+news
+  overlap of distributions      R@1   7.5%   R@10  26.2%
+  expected calibration error 2.0%
+wiki
+  overlap of distributions      R@1   2.4%   R@10   9.6%
+  expected calibration error 0.7%
+== abl 2 seed 2
+step  3000  loss 3.973  acc 0.200  kl  18.3  |  held-out loss 3.967  acc 0.197  |  grad 0.81  80 ms/step
+news
+  overlap of distributions      R@1   6.1%   R@10  23.3%
+  expected calibration error 2.8%
+wiki
+  overlap of distributions      R@1   1.2%   R@10   8.4%
+  expected calibration error 0.3%
+ALLDONE

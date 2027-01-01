@@ -1,0 +1,35 @@
+# Data and models: large, and kept out of git on purpose
+/corpora/
+/models/
+/attic/
+/src/wikipedia/
+*.tsv
+*.crops
+*.bin
+*.idx
+*.gz
+*.part
+*.parquet
+/src/train.txt
+/src/heldout_*.txt
+
+# Batch ids saved by haiku_pairs.py
+*.batches.json
+
+# Build outputs
+*.o
+/src/ellipsoid
+/src/diagonal
+/src/point
+/src/exp
+/src/main_run
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json

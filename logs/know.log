@@ -1,0 +1,47 @@
+#### wiki20k layers 0
+20000 ambiguous items, vocabulary 8192, 1.67M parameters, 0 axes, 2 threads
+step  1000  loss 4.616  acc 0.077  kl   6.1  |  held-out loss 4.677  acc 0.066  |  grad 0.86  41 ms/step
+step  2000  loss 3.922  acc 0.155  kl   9.3  |  held-out loss 4.206  acc 0.119  |  grad 0.79  45 ms/step
+step  3000  loss 3.656  acc 0.194  kl  10.8  |  held-out loss 3.932  acc 0.174  |  grad 1.00  45 ms/step
+step  4000  loss 3.483  acc 0.220  kl  11.8  |  held-out loss 3.868  acc 0.186  |  grad 0.93  44 ms/step
+step  5000  loss 3.322  acc 0.245  kl  12.5  |  held-out loss 3.651  acc 0.178  |  grad 0.95  44 ms/step
+step  6000  loss 3.188  acc 0.267  kl  13.1  |  held-out loss 3.523  acc 0.229  |  grad 1.06  44 ms/step
+step  7000  loss 3.067  acc 0.286  kl  13.5  |  held-out loss 3.415  acc 0.223  |  grad 1.14  43 ms/step
+step  8000  loss 2.942  acc 0.308  kl  13.9  |  held-out loss 3.261  acc 0.219  |  grad 1.27  43 ms/step
+step  9000  loss 2.831  acc 0.326  kl  14.2  |  held-out loss 3.196  acc 0.244  |  grad 1.38  43 ms/step
+step 10000  loss 2.738  acc 0.342  kl  14.6  |  held-out loss 3.056  acc 0.262  |  grad 1.40  44 ms/step
+step 11000  loss 2.677  acc 0.353  kl  14.7  |  held-out loss 3.017  acc 0.264  |  grad 1.53  43 ms/step
+step 12000  loss 2.638  acc 0.359  kl  14.8  |  held-out loss 2.985  acc 0.271  |  grad 1.62  43 ms/step
+== on the 20k test items
+1000 queries against 2616 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      663            36.5%          15.8%        4.346           84.0
+         3      163            21.9%           4.3%        4.716           85.4
+         4       69            16.7%           1.4%        4.797           85.3
+         5      105            20.0%           1.0%        4.524           85.5
+       all     1000            28.4%          11.4%        4.456           84.5
+  passage entropy 88.2; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### wiki80k layers 0
+80104 ambiguous items, vocabulary 8192, 1.67M parameters, 0 axes, 2 threads
+step  1000  loss 4.703  acc 0.071  kl   5.7  |  held-out loss 4.826  acc 0.029  |  grad 0.85  38 ms/step
+step  2000  loss 4.152  acc 0.133  kl   8.1  |  held-out loss 4.625  acc 0.074  |  grad 0.69  38 ms/step
+step  3000  loss 3.968  acc 0.159  kl   9.0  |  held-out loss 4.534  acc 0.076  |  grad 0.67  37 ms/step
+step  4000  loss 3.856  acc 0.174  kl   9.6  |  held-out loss 4.430  acc 0.104  |  grad 0.68  38 ms/step
+step  5000  loss 3.771  acc 0.186  kl  10.0  |  held-out loss 4.292  acc 0.107  |  grad 0.71  37 ms/step
+step  6000  loss 3.688  acc 0.199  kl  10.3  |  held-out loss 4.346  acc 0.117  |  grad 0.77  37 ms/step
+step  7000  loss 3.615  acc 0.209  kl  10.6  |  held-out loss 4.218  acc 0.117  |  grad 0.83  37 ms/step
+step  8000  loss 3.542  acc 0.219  kl  10.8  |  held-out loss 4.190  acc 0.133  |  grad 0.88  37 ms/step
+step  9000  loss 3.475  acc 0.228  kl  10.9  |  held-out loss 4.110  acc 0.146  |  grad 0.92  37 ms/step
+step 10000  loss 3.428  acc 0.235  kl  11.0  |  held-out loss 4.080  acc 0.141  |  grad 0.94  37 ms/step
+step 11000  loss 3.387  acc 0.239  kl  11.2  |  held-out loss 4.045  acc 0.158  |  grad 0.99  38 ms/step
+step 12000  loss 3.378  acc 0.241  kl  11.2  |  held-out loss 4.030  acc 0.158  |  grad 1.03  38 ms/step
+== on the 20k test items
+1000 queries against 2616 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      663            20.1%           8.9%        5.325           87.6
+         3      163            13.3%           1.8%        5.245           88.0
+         4       69            10.1%           1.4%        5.221           88.0
+         5      105            10.9%           0.0%        4.999           87.9
+       all     1000            15.9%           6.3%        5.270           87.7
+  passage entropy 88.0; excess is the divergence from an even split over the true senses, so 0 is perfect
+#### wiki80k layers 2

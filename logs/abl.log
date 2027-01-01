@@ -1,0 +1,36 @@
+== ablation 0
+135570 passages, 9004909 tokens, vocabulary 8192, 1.52M parameters, 2 threads
+step   250  loss 5.477  acc 0.015  kl   5.7  |  held-out loss 5.055  acc 0.029  |  grad 1.27  291 ms/step
+step   500  loss 4.899  acc 0.041  kl   6.2  |  held-out loss 4.805  acc 0.053  |  grad 1.13  298 ms/step
+step   750  loss 4.717  acc 0.064  kl   8.0  |  held-out loss 4.611  acc 0.082  |  grad 1.00  304 ms/step
+step  1000  loss 4.584  acc 0.083  kl   9.5  |  held-out loss 4.503  acc 0.080  |  grad 0.90  278 ms/step
+step  1250  loss 4.478  acc 0.100  kl  10.5  |  held-out loss 4.437  acc 0.098  |  grad 0.98  280 ms/step
+step  1500  loss 4.397  acc 0.113  kl  10.8  |  held-out loss 4.332  acc 0.113  |  grad 0.96  272 ms/step
+step  1750  loss 4.316  acc 0.125  kl  11.3  |  held-out loss 4.297  acc 0.129  |  grad 1.00  291 ms/step
+step  2000  loss 4.252  acc 0.134  kl  11.4  |  held-out loss 4.244  acc 0.125  |  grad 1.09  289 ms/step
+step  2250  loss 4.215  acc 0.139  kl  11.7  |  held-out loss 4.214  acc 0.123  |  grad 1.06  284 ms/step
+step  2500  loss 4.216  acc 0.139  kl  11.6  |  held-out loss 4.202  acc 0.135  |  grad 1.19  278 ms/step
+== ablation 1
+135570 passages, 9004909 tokens, vocabulary 8192, 1.52M parameters, 2 threads
+step   250  loss 5.452  acc 0.012  kl   2.8  |  held-out loss 5.106  acc 0.023  |  grad 1.67  272 ms/step
+step   500  loss 4.996  acc 0.030  kl   2.9  |  held-out loss 4.875  acc 0.041  |  grad 0.95  280 ms/step
+step   750  loss 4.783  acc 0.056  kl   3.3  |  held-out loss 4.603  acc 0.064  |  grad 0.95  271 ms/step
+step  1000  loss 4.622  acc 0.076  kl   3.4  |  held-out loss 4.461  acc 0.086  |  grad 0.95  269 ms/step
+step  1250  loss 4.509  acc 0.092  kl   3.4  |  held-out loss 4.384  acc 0.092  |  grad 0.99  287 ms/step
+step  1500  loss 4.419  acc 0.105  kl   3.6  |  held-out loss 4.298  acc 0.104  |  grad 1.05  281 ms/step
+step  1750  loss 4.344  acc 0.118  kl   3.8  |  held-out loss 4.241  acc 0.127  |  grad 1.19  276 ms/step
+step  2000  loss 4.278  acc 0.125  kl   3.9  |  held-out loss 4.227  acc 0.139  |  grad 1.12  271 ms/step
+step  2250  loss 4.241  acc 0.132  kl   4.0  |  held-out loss 4.198  acc 0.141  |  grad 1.15  279 ms/step
+step  2500  loss 4.243  acc 0.132  kl   4.1  |  held-out loss 4.189  acc 0.139  |  grad 1.14  277 ms/step
+== ablation 2
+135570 passages, 9004909 tokens, vocabulary 8192, 1.52M parameters, 2 threads
+step   250  loss 5.620  acc 0.015  kl  16.9  |  held-out loss 5.024  acc 0.031  |  grad 1.49  278 ms/step
+step   500  loss 4.945  acc 0.035  kl  17.0  |  held-out loss 4.877  acc 0.043  |  grad 0.97  278 ms/step
+step   750  loss 4.785  acc 0.052  kl  17.1  |  held-out loss 4.696  acc 0.051  |  grad 0.92  278 ms/step
+step  1000  loss 4.665  acc 0.071  kl  17.3  |  held-out loss 4.602  acc 0.059  |  grad 1.02  278 ms/step
+step  1250  loss 4.575  acc 0.085  kl  17.4  |  held-out loss 4.497  acc 0.062  |  grad 0.90  271 ms/step
+step  1500  loss 4.500  acc 0.096  kl  17.5  |  held-out loss 4.437  acc 0.088  |  grad 0.96  276 ms/step
+step  1750  loss 4.427  acc 0.109  kl  17.5  |  held-out loss 4.394  acc 0.115  |  grad 1.05  278 ms/step
+step  2000  loss 4.365  acc 0.116  kl  17.6  |  held-out loss 4.343  acc 0.119  |  grad 1.06  271 ms/step
+step  2250  loss 4.339  acc 0.123  kl  17.6  |  held-out loss 4.318  acc 0.121  |  grad 1.10  277 ms/step
+step  2500  loss 4.332  acc 0.123  kl  17.6  |  held-out loss 4.305  acc 0.127  |  grad 1.14  271 ms/step

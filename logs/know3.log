@@ -1,0 +1,22 @@
+20000 ambiguous items, vocabulary 32768, 6.39M parameters, 0 axes, 2 threads
+step  1000  loss 4.476  acc 0.093  kl   6.9  |  held-out loss 4.396  acc 0.092  |  grad 0.87  85 ms/step
+step  2000  loss 3.567  acc 0.207  kl  10.8  |  held-out loss 3.983  acc 0.156  |  grad 0.98  80 ms/step
+step  3000  loss 3.177  acc 0.274  kl  12.6  |  held-out loss 3.880  acc 0.152  |  grad 0.91  79 ms/step
+step  4000  loss 2.916  acc 0.321  kl  13.8  |  held-out loss 3.626  acc 0.223  |  grad 0.96  84 ms/step
+step  5000  loss 2.687  acc 0.362  kl  14.7  |  held-out loss 3.377  acc 0.227  |  grad 0.97  84 ms/step
+step  6000  loss 2.497  acc 0.399  kl  15.4  |  held-out loss 3.371  acc 0.293  |  grad 1.04  83 ms/step
+step  7000  loss 2.315  acc 0.436  kl  16.0  |  held-out loss 3.149  acc 0.295  |  grad 1.18  83 ms/step
+step  8000  loss 2.146  acc 0.468  kl  16.5  |  held-out loss 3.144  acc 0.287  |  grad 1.26  89 ms/step
+step  9000  loss 1.983  acc 0.503  kl  17.0  |  held-out loss 3.119  acc 0.297  |  grad 1.35  88 ms/step
+step 10000  loss 1.863  acc 0.528  kl  17.4  |  held-out loss 2.962  acc 0.320  |  grad 1.34  87 ms/step
+step 11000  loss 1.772  acc 0.545  kl  17.7  |  held-out loss 2.908  acc 0.332  |  grad 1.46  85 ms/step
+step 12000  loss 1.722  acc 0.557  kl  17.9  |  held-out loss 2.887  acc 0.336  |  grad 1.55  82 ms/step
+1000 queries against 2616 unseen passages, 0 axes
+    senses  queries senses in top 10  all in top 10  excess nats  query entropy
+         2      663            43.4%          22.6%        4.163           80.3
+         3      163            27.0%           4.9%        4.649           82.4
+         4       69            23.9%           1.4%        4.622           82.7
+         5      105            19.6%           0.0%        4.505           83.5
+       all     1000            33.5%          15.9%        4.309           81.2
+  passage entropy 85.4; excess is the divergence from an even split over the true senses, so 0 is perfect
+ALLDONE
