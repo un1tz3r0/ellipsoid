@@ -5,11 +5,13 @@ Probabilistic text embeddings from scratch in C++23, with the logs behind the re
 **The corpora and trained models are not in this repository**, because they are too large for git. `check` works straight away; the two `eval` commands below need files you have to [rebuild](#rebuilding-the-corpora-and-models) first.
 
     cd src
-    g++-14 -std=c++23 -O3 -march=native -ffast-math -fno-finite-math-only -pthread ellipsoid.cpp -o ellipsoid
-    g++-14 -std=c++23 -O3 -march=native -ffast-math -fno-finite-math-only -pthread -DAXES=0 ellipsoid.cpp -o diagonal
+    sh build.sh
+    sh build.sh ellipsoid.cpp diagonal -DAXES=0
     ./ellipsoid check
     ./ellipsoid eval ../corpora/heldout_news.txt ../models/model.bin
     ./diagonal eval ../corpora/wiki20k.tsv ../models/k.wiki20k.v32k.bin
+
+`build.sh` needs GCC 14 or newer and picks the newest one installed; set `CXX` to use a different compiler.
 
 | Folder | Contents |
 |---|---|
